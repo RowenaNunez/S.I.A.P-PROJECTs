@@ -1,0 +1,236 @@
+html{
+    scroll-behavior: smooth;
+}
+#header{
+    background-color: #FBF3D5;
+}
+.navbar{
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav-links{
+    display: flex;
+    gap:24px;
+}
+
+.nav-links li{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 20px;
+
+    list-style: none;
+     display: center;
+    justify-content: center;
+     text-align: center;
+    margin-left: 15%;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: #151515;
+    
+}
+
+
+
+/*home*/
+#Home{
+    background-color: #9CAFAA;
+  margin: 0 ;
+  padding-bottom: 50px;
+}
+#Home h2{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: bold;
+
+    text-align: center;
+  margin-top: 0;
+  padding-top: 20px; 
+}
+.home-text{
+    flex: 1;
+  justify-items: center;
+  text-align: center;
+  justify-content: center;
+}
+.home-text h1{
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: bold;
+
+    margin-bottom: 20%;
+}
+.home-text p{
+        font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+.cards{    
+    max-width: 100%;
+    height: 300px;
+      border: 1px solid #ccc;
+      padding: 20px;    
+    background-color: #FBF3D5;
+    box-shadow: 10px 2px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+     display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+      justify-content: row;
+    margin: 30px;
+    padding: 24px 20px;
+   
+    
+}
+.column-cards{
+    justify-content: center;
+    max-width: 700px;
+  margin: 20px auto;
+  
+    
+}
+
+.cards img {
+    width: 300px;
+    height:300px;
+    object-fit: cover;
+    border-radius: 50% / 40%;
+    flex-shrink: 0;
+    
+}
+
+/*about*/
+#About{
+    background-color: #D6DAC8;
+    margin: 0;
+    padding: 60px 50px 100px 50px;
+}
+.about-text{
+   
+    text-align: center;
+    padding: 40px 20px;
+}
+#About h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 36px;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 60px;
+    
+}
+#About p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    line-height: 1.8;
+    margin-bottom: 50px;
+}
+
+.About-a a{
+    color: #151515;
+    
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    
+}
+
+
+
+
+
+/*SKILLS*/
+#Skills{
+    background-color:#9CAFAA ;
+    margin: 0;
+        padding:   20px 50px 100px 50px;
+    text-align: center;
+}
+#Skills h1{
+    font-style: italic;
+    font-size: 2em;
+    margin-bottom: 40px;
+}
+.skills-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.skills-card{
+background-color: #FBF3D5;
+border-radius: 16px;
+width: 180px;
+padding: 20px;
+text-align: center;
+box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+margin-bottom: 30px;
+}
+.skills-card img{
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+.skills-card h3{
+    font-style: italic;
+    font-size: 1.3em;
+    margin: 10px 0;
+}
+.skills-card p{
+    margin: 5px;
+    font-size: 16px;
+}
+
+
+
+
+/*PROJECTT*/
+/* Projects Section */
+#projects {
+  background-color: #D6DAC8;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+#projects h2 {
+  font-style: italic;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.projects-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  width: 300px;
+  background-color: #FBF3D5;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+        font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  margin: 0;
+}
